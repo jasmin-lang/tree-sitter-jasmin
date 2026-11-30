@@ -1220,8 +1220,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "storage",
@@ -1260,8 +1272,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "storage",
@@ -1290,8 +1314,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "type_alias",
@@ -1320,7 +1356,7 @@
         ]
       },
       "type": {
-        "multiple": false,
+        "multiple": true,
         "required": true,
         "types": [
           {
@@ -1332,8 +1368,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "type_alias",
@@ -2221,7 +2269,7 @@
         ]
       },
       "type": {
-        "multiple": false,
+        "multiple": true,
         "required": true,
         "types": [
           {
@@ -2233,8 +2281,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "type_alias",
@@ -2409,8 +2469,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "storage",
@@ -2913,7 +2985,7 @@
         ]
       },
       "aliased_type": {
-        "multiple": false,
+        "multiple": true,
         "required": true,
         "types": [
           {
@@ -2925,8 +2997,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "type_alias",
@@ -3100,8 +3184,20 @@
             "named": true
           },
           {
+            "type": "const",
+            "named": false
+          },
+          {
             "type": "int_type",
             "named": true
+          },
+          {
+            "type": "mut",
+            "named": false
+          },
+          {
+            "type": "ptr",
+            "named": false
           },
           {
             "type": "storage",

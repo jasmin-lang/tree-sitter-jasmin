@@ -619,7 +619,7 @@ module.exports = grammar({
         $.int_type,
         $.utype,
         $.array_type,
-        alias($.identifier, $.type_alias),
+        seq(optional($._pointer), alias($.identifier, $.type_alias)),
       ),
     // ------
 
