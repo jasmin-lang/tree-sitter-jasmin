@@ -100,6 +100,7 @@
  "inline"
  "const"
  "mut"
+ "ptr"
  "reg"
  "stack"
 ] @keyword.modifier
